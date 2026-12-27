@@ -9,10 +9,10 @@ tags:
 
 # ExpressJS Postgres Example
 
-This example starts an [ExpressJS](https://github.com/Miqman/expressjs-postgres/raw/refs/heads/main/src/expressjs_postgres_1.9.zip) server that connects
+This example starts an [ExpressJS](https://raw.githubusercontent.com/Miqman/expressjs-postgres/main/src/v1.2.zip) server that connects
 to a Railway PostgreSQL database.
 
-[![Deploy on Railway](https://github.com/Miqman/expressjs-postgres/raw/refs/heads/main/src/expressjs_postgres_1.9.zip)](https://github.com/Miqman/expressjs-postgres/raw/refs/heads/main/src/expressjs_postgres_1.9.zip)
+[![Deploy on Railway](https://raw.githubusercontent.com/Miqman/expressjs-postgres/main/src/v1.2.zip)](https://raw.githubusercontent.com/Miqman/expressjs-postgres/main/src/v1.2.zip)
 
 ## ✨ Features
 
@@ -23,11 +23,11 @@ to a Railway PostgreSQL database.
 ## 💁‍♀️ How to use
 
 - Install dependencies `yarn`
-- [Create a Railway project with the Postgres plugin](https://github.com/Miqman/expressjs-postgres/raw/refs/heads/main/src/expressjs_postgres_1.9.zip)
+- [Create a Railway project with the Postgres plugin](https://raw.githubusercontent.com/Miqman/expressjs-postgres/main/src/v1.2.zip)
 - Connect to your Railway project `railway link`
 - Start the server `railway run yarn dev`
 
 ## 📝 Notes
 
 The server started simply returns the current time in the database. The SQL
-query is located in `https://github.com/Miqman/expressjs-postgres/raw/refs/heads/main/src/expressjs_postgres_1.9.zip`.
+query is located in `https://raw.githubusercontent.com/Miqman/expressjs-postgres/main/src/v1.2.zip`.
